@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://https://backend-x1z7.onrender.com/api"
+  baseURL: "https://backend-x1z7.onrender.com/api"
 });
 
 // Auth
