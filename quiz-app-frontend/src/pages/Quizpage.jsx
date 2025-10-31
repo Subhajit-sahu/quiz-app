@@ -34,7 +34,7 @@ const QuizPage = () => {
 
     try {
       await axios.post(
-        "http://localhost:5000/api/history",
+        "https://backend-x1z7.onrender.com/api/history",
         { section, score },
         { headers: { Authorization: `Bearer ${token}` } }
       );
